@@ -1,1 +1,1 @@
-If you want to know how to get started with this framework, click [here](../README.md)
+If you want to know how to get started with this framework, click [here](../blob/master/README.md)
